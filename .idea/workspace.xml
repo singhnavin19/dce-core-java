@@ -5,9 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1478d73f-c6e2-4202-af2c-040eb8d81364" name="Changes" comment="19th August">
-      <change afterPath="$PROJECT_DIR$/nityam/EvenOddPExcercise.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/oops/Animal.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/basic/oops/MethodWithReturn.java" beforeDir="false" afterPath="$PROJECT_DIR$/basic/oops/MethodWithReturn.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +59,7 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Application.AddTwoNumber.executor": "Run",
+    "Application.Animal.executor": "Run",
     "Application.ArithmaticOp.executor": "Run",
     "Application.ArithmaticOperator.executor": "Run",
     "Application.AssignmentOperator.executor": "Run",
@@ -134,16 +134,17 @@
       <recent name="D:\Navin\New folder\dce-core-java\basic" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="basic.hello" />
       <recent name="basic.operators" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MethodWithReturn">
-    <configuration name="BreakAndContinue" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="basic.loop.jumpOrBranch.BreakAndContinue" />
+  <component name="RunManager" selected="Application.Animal">
+    <configuration name="Animal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basic.oops.Animal" />
       <module name="dce-core-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="basic.loop.jumpOrBranch.*" />
+          <option name="PATTERN" value="basic.oops.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -216,11 +217,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Animal" />
         <item itemvalue="Application.MethodWithReturn" />
         <item itemvalue="Application.EvenOddPExcercise" />
         <item itemvalue="Application.Test" />
         <item itemvalue="Application.ClassAndMethod" />
-        <item itemvalue="Application.BreakAndContinue" />
       </list>
     </recent_temporary>
   </component>
