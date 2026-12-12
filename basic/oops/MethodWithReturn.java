@@ -10,7 +10,7 @@ public class MethodWithReturn {
 
     static void main(String[] args) {
         MethodWithReturn obj1=new MethodWithReturn();
-
+        System.out.println("method call="+obj1.piyush(10,30));
         MethodWithReturn obj2=new MethodWithReturn();
         System.out.println(obj2.x);
         obj2.x=30;

@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1478d73f-c6e2-4202-af2c-040eb8d81364" name="Changes" comment="19th August">
+      <change afterPath="$PROJECT_DIR$/nityam/EvenOddPExcercise.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/basic/oops/MethodWithReturn.java" beforeDir="false" afterPath="$PROJECT_DIR$/basic/oops/MethodWithReturn.java" afterDir="false" />
     </list>
@@ -75,6 +76,7 @@
     "Application.DoWhileLoop.executor": "Run",
     "Application.DynamicStudent.executor": "Run",
     "Application.EncapMain.executor": "Run",
+    "Application.EvenOddPExcercise.executor": "Debug",
     "Application.FatherOfAllClass.executor": "Run",
     "Application.FooBaar.executor": "Run",
     "Application.FooBaarIfElse.executor": "Run",
@@ -162,12 +164,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DoWhileLoop" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="basic.loop.DoWhileLoop" />
+    <configuration name="EvenOddPExcercise" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="nityam.EvenOddPExcercise" />
       <module name="dce-core-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="basic.loop.*" />
+          <option name="PATTERN" value="nityam.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -215,10 +217,10 @@
     <recent_temporary>
       <list>
         <item itemvalue="Application.MethodWithReturn" />
+        <item itemvalue="Application.EvenOddPExcercise" />
         <item itemvalue="Application.Test" />
         <item itemvalue="Application.ClassAndMethod" />
         <item itemvalue="Application.BreakAndContinue" />
-        <item itemvalue="Application.DoWhileLoop" />
       </list>
     </recent_temporary>
   </component>
@@ -290,5 +292,16 @@
     <MESSAGE value="loop" />
     <MESSAGE value="19th August" />
     <option name="LAST_COMMIT_MESSAGE" value="19th August" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/nityam/EvenOddPExcercise.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
