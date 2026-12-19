@@ -5,13 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1478d73f-c6e2-4202-af2c-040eb8d81364" name="Changes" comment="19th August">
-      <change afterPath="$PROJECT_DIR$/basic/inheritance/Animal.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/basic/inheritance/Cat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/basic/inheritance/PersianCAT.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/basic/inheritance/XYZCat.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nityam/IfExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nityam/NestedIf.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/Animal2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/Movie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/nityam/SwitchCase.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/basic/inheritance/XYZCat.java" beforeDir="false" afterPath="$PROJECT_DIR$/basic/inheritance/XYZCat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/basic/inheritance/~$heritance.docx" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -65,6 +64,7 @@
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Application.AddTwoNumber.executor": "Run",
     "Application.Animal.executor": "Run",
+    "Application.Animal2.executor": "Run",
     "Application.ArithmaticOp.executor": "Run",
     "Application.ArithmaticOperator.executor": "Run",
     "Application.AssignmentOperator.executor": "Run",
@@ -110,6 +110,7 @@
     "Application.StringBuilderAndBuffer.executor": "Run",
     "Application.StringImmutable.executor": "Run",
     "Application.StringInternalStorage.executor": "Run",
+    "Application.SwitchCase.executor": "Run",
     "Application.SwitchExample1.executor": "Run",
     "Application.Test.executor": "Run",
     "Application.TypeOfVariable2.executor": "Run",
@@ -146,13 +147,13 @@
       <recent name="basic.operators" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.PersianCAT">
-    <configuration name="Animal" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="basic.oops.Animal" />
+  <component name="RunManager" selected="Application.SwitchCase">
+    <configuration name="Animal2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basic.abstractandinterface.Animal2" />
       <module name="dce-core-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="basic.oops.*" />
+          <option name="PATTERN" value="basic.abstractandinterface.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -166,19 +167,6 @@
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="basic.inheritance.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="IfExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="nityam.IfExample" />
-      <module name="dce-core-java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="nityam.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -212,6 +200,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="SwitchCase" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="nityam.SwitchCase" />
+      <module name="dce-core-java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="nityam.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <method v="2">
         <option name="Make" enabled="true" />
@@ -225,11 +226,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.SwitchCase" />
+        <item itemvalue="Application.Animal2" />
         <item itemvalue="Application.PersianCAT" />
         <item itemvalue="Application.NestedIf" />
         <item itemvalue="Application.Cat" />
-        <item itemvalue="Application.IfExample" />
-        <item itemvalue="Application.Animal" />
       </list>
     </recent_temporary>
   </component>
@@ -309,6 +310,11 @@
           <url>file://$PROJECT_DIR$/nityam/EvenOddPExcercise.java</url>
           <line>7</line>
           <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/nityam/SwitchCase.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="4" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
