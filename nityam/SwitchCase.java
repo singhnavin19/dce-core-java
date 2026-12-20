@@ -9,17 +9,16 @@ public class SwitchCase {
         int no=scanner.nextInt();
         switch (no){
 
-            case 1: //case (no==1)
-                System.out.println("Case One");
-                break;
-            case 2:
-                System.out.println("Case two");
+            case 1,2: System.out.println("Case One And Two");
                 break;
             case 3:
-                System.out.println("Three");
+                System.out.println("Case three");
                 break;
             case 4:
                 System.out.println("Four");
+                break;
+            case 5:
+                System.out.println("Five");
                 break;
 
         }

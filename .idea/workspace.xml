@@ -5,12 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1478d73f-c6e2-4202-af2c-040eb8d81364" name="Changes" comment="19th August">
-      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/Animal2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/Movie.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/nityam/SwitchCase.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/HelloAndByByeInHindi.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/abstractandinterface/Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/encap/ProductPrice.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/basic/polymorphism/MethodOverloading.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/basic/inheritance/XYZCat.java" beforeDir="false" afterPath="$PROJECT_DIR$/basic/inheritance/XYZCat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/basic/inheritance/~$heritance.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/nityam/SwitchCase.java" beforeDir="false" afterPath="$PROJECT_DIR$/nityam/SwitchCase.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,9 +20,9 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Interface" />
         <option value="Exception" />
         <option value="AnnotationType" />
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -89,6 +89,7 @@
     "Application.ForLoopBasic.executor": "Run",
     "Application.Hello (1).executor": "Run",
     "Application.Hello.executor": "Run",
+    "Application.HelloAndByByeInHindi.executor": "Run",
     "Application.HelloByeBye.executor": "Run",
     "Application.IfExample.executor": "Run",
     "Application.IfExampleForAge.executor": "Run",
@@ -147,7 +148,7 @@
       <recent name="basic.operators" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.SwitchCase">
+  <component name="RunManager" selected="Application.HelloAndByByeInHindi">
     <configuration name="Animal2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="basic.abstractandinterface.Animal2" />
       <module name="dce-core-java" />
@@ -161,12 +162,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Cat" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="basic.inheritance.Cat" />
+    <configuration name="HelloAndByByeInHindi" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="basic.abstractandinterface.HelloAndByByeInHindi" />
       <module name="dce-core-java" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="basic.inheritance.*" />
+          <option name="PATTERN" value="basic.abstractandinterface.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -226,11 +227,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.HelloAndByByeInHindi" />
         <item itemvalue="Application.SwitchCase" />
         <item itemvalue="Application.Animal2" />
         <item itemvalue="Application.PersianCAT" />
         <item itemvalue="Application.NestedIf" />
-        <item itemvalue="Application.Cat" />
       </list>
     </recent_temporary>
   </component>
